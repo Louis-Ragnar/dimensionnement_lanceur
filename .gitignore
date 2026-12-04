@@ -1,0 +1,101 @@
+# ==========================================
+# MATLAB
+# ==========================================
+# Autosave and backup files
+*.asv
+*.m~
+
+# Compiled MEX files
+*.mex*
+
+# Simulink autosaves, cache, and code generation
+*.slxc
+*.autosave
+slprj/
+sfprj/
+*_ert_rtw/
+*_grt_rtw/
+
+# App Designer / Legacy GUIDE
+*.mlapp~
+
+# Packaged toolboxes and apps
+*.mltbx
+*.mlappinstall
+
+# MATLAB Project metadata (uncomment if you don't want to share project settings)
+# .SimulinkProject/
+# resources/
+
+# Optional: Large binary data files (uncomment if you don't track data in Git)
+# *.mat
+
+# ==========================================
+# Python
+# ==========================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Testing & coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+nosetests.xml
+coverage.xml
+
+# Type checkers & linters
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# ==========================================
+# IDEs & Operating Systems
+# ==========================================
+# VS Code & PyCharm
+.vscode/
+.idea/
+
+# macOS & Windows
+.DS_Store
+Thumbs.db
+Desktop.ini
