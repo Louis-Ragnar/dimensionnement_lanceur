@@ -7,8 +7,8 @@ h = h/1000;
 
 % Au-dessus de 86 km : atmosphere negligee
 if h >= 86
-    pa = 0;
-    rho = 0;
+    pa = 0.3732;
+    rho = 6.955e-06;
     return
 end
 

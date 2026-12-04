@@ -43,7 +43,6 @@ mf  = [225e3 75e3 10e3];        % Masse finale (kg)
 dv  = [3442 3324 7029];         % Delta-v (m/s)
 T   = [10.875e6 1.750e6 600e3]; % Poussee (N)
 q   = [3697 446 153];            % Debit massique (kg/s)
-tc  = [135.3 224.2 326.9];     % Duree combustion (s)
 
 Sn = [0 0 0];                    % Surface tuyere (m2)
 
@@ -76,7 +75,6 @@ for i = 1:3
     p(i).dv = dv(i);
     p(i).T = T(i);
     p(i).q = q(i);
-    p(i).tc = tc(i);
 
     p(i).SN = Sn(i);
     p(i).Sref = Sref;
@@ -112,6 +110,7 @@ for i = 1:3
     p(i).t0 = t0;
 
     % Integration de l'etage
+    tc(i) = (mi(i)-mf(i))/q(i);
     [ti, Yi] = ode45(@(t,Y) dynamique(t,Y,p(i)), ...
                      [t0 t0+tc(i)], Y0);
 
