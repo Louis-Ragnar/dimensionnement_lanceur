@@ -49,7 +49,7 @@ Sn = [0 0 0];                    % Surface tuyere (m2)
 
 % Parametres aerodynamiques provisoires
 Sref = 50;                       % Surface de reference (m2)
-Cx = 0.5;                        % Coefficient de trainee
+Cx = 0.0;                        % Coefficient de trainee
 
 % Angles de pilotage
 theta = [0.1 50 50];             % Angles (degres)
@@ -128,6 +128,8 @@ for i = 1:3
     Y0 = Yi(end,:)';
 
     fprintf('  Masse en fin de combustion : %.0f kg\n', Y0(5));
+    fprintf('  Vitesse en fin de combustion : %.0f m/s\n', sqrt(Y0(3)^2 + Y0(4)^2));
+    fprintf('  Altitude en fin de combustion : %.0f km\n', (sqrt(Y0(1)^2 + Y0(2)^2) - Rt)/1000);
 
     % Separation de la structure et passage a l'etage suivant
     if i < 3
